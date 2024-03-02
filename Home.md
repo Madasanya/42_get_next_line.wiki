@@ -2,6 +2,9 @@ Welcome to the 42_get_next_line wiki!
 
 # Link Collection
 
+## Buffer
+https://github.com/Madasanya/hidden/blob/main/buffer.pdf
+
 ## Static Variable:
 https://en.wikipedia.org/wiki/Static_variable
 
